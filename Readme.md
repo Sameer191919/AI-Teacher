@@ -109,26 +109,3 @@ ai-teacher-demo/
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- [Daily.co](https://daily.co) for real-time communication infrastructure
-- [Anthropic](https://anthropic.com) for Claude AI model
-- [OpenAI](https://openai.com) for real-time AI capabilities
-- [Vercel](https://vercel.com) for hosting and deployment platform
-
-## Support
-
-For support, please open an issue in the GitHub repository or contact [patilsuyash892@gmail.com](mailto:patilsuyash892@gmail.com).
-Instagram : https://www.instagram.com/_suyashpatil_/
-Ph No : +91 7483543757
-
----
-
-### Deployment URL : https://ai-teacher-rho.vercel.app/
-
-Built with ❤️ by Suyash Ganesh Patil
